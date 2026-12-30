@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Recipe | Foodieland</title>
+  <meta name="description" content="Ingredients, nutrition and step by step directions.">
+  <link rel="icon" href="img/ui/vegan.webp" type="image/webp">
+  <link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="recipe" data-nav="Recipes">
+  <a class="visually-hidden-focusable" href="#main">Skip to content</a>
+  <header data-block="navbar"></header>
+  <noscript><p class="container empty">Please turn on JavaScript to see the recipes.</p></noscript>
+
+  <main id="main">
+    <article class="container page-top">
+      <header class="recipe-head">
+        <div>
+          <h1 class="display" id="title"></h1>
+          <ul class="recipe-meta list-unstyled" id="recipeMeta"></ul>
+        </div>
+        <div class="round-actions">
+          <button type="button" id="print"><span><svg class="icon" aria-hidden="true"><use href="#i-printer"></use></svg></span>Print</button>
+          <button type="button" id="share"><span><svg class="icon" aria-hidden="true"><use href="#i-share"></use></svg></span>Share</button>
+        </div>
+      </header>
+
+      <div class="row row-wide recipe-hero">
+        <div class="col-lg-8">
+          <div class="recipe-media">
+            <img id="recipePhoto" alt="">
+            <button class="play" type="button" data-bs-toggle="modal" data-bs-target="#videoModal" aria-label="Play the recipe video"><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M4 3.5v23a2 2 0 0 0 3 1.7l20-11.5a2 2 0 0 0 0-3.4L7 1.8a2 2 0 0 0-3 1.7z" fill="currentColor"/></svg></button>
+          </div>
+        </div>
+        <div class="col-lg-4">
+          <section class="nutrition" aria-labelledby="nutritionTitle">
+            <h2 id="nutritionTitle">Nutrition Information</h2>
+            <dl id="nutrition"></dl>
+            <p id="nutritionNote"></p>
+          </section>
+        </div>
+      </div>
+
+      <p class="recipe-intro" id="intro"></p>
+
+      <div class="row row-wide recipe-body">
+        <div class="col-lg-8">
+          <h2 class="h2-small">Ingredients</h2>
+          <div id="ingredients"></div>
+          <h2 class="h2-small section-directions">Directions</h2>
+          <ol id="directions"></ol>
+        </div>
+        <div class="col-lg-4" id="sidebar"></div>
+      </div>
+    </article>
+
+    <div class="modal fade" id="videoModal" tabindex="-1" aria-label="Recipe video">
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header border-0"><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div>
+          <div class="modal-body pt-0"></div>
+        </div>
+      </div>
+    </div>
+    <div data-block="subscribe"></div>
+    <div id="recommended"></div>
+  </main>
+
+  <footer data-block="footer"></footer>
+
+  <script src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
+  <script src="js/icons.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

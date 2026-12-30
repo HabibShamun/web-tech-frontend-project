@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Foodieland | Simple and tasty recipes</title>
+  <meta name="description" content="Simple and tasty recipes, cooking guides and ideas for every meal.">
+  <link rel="icon" href="img/ui/vegan.webp" type="image/webp">
+  <link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home" data-nav="Home">
+  <a class="visually-hidden-focusable" href="#main">Skip to content</a>
+  <header data-block="navbar"></header>
+  <noscript><p class="container empty">Please turn on JavaScript to see the recipes.</p></noscript>
+
+  <main id="main">
+    <h1 class="visually-hidden">Foodieland recipes</h1>
+
+    <section id="featured" aria-roledescription="carousel" aria-label="Featured recipes">
+      <div class="slides"></div>
+      <div class="slider-controls">
+        <button class="slider-prev" type="button" aria-label="Previous slide"><svg class="icon" aria-hidden="true"><use href="#i-chevron"></use></svg></button>
+        <div class="slider-dots"></div>
+        <button class="slider-next" type="button" aria-label="Next slide"><svg class="icon" aria-hidden="true"><use href="#i-chevron"></use></svg></button>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="section-head">
+        <h2>Categories</h2>
+        <a class="btn btn-sky" href="recipes.html">View All Categories</a>
+      </div>
+      <div class="row row-cards row-cols-2 row-cols-md-3 row-cols-lg-6" id="categories"></div>
+    </section>
+
+    <section class="section container">
+      <h2 class="text-center">Simple and tasty recipes</h2>
+      <p class="section-intro">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua</p>
+      <div class="row row-cards row-cols-1 row-cols-md-2 row-cols-lg-3" id="homeRecipes"></div>
+    </section>
+
+    <section class="section container">
+      <div class="learn">
+        <div>
+          <h2>Everyone can be a <br class="d-none d-xl-block">chef in their own kitchen</h2>
+          <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua</p>
+          <a class="btn btn-primary" href="post.html?id=professional-chef">Learn More</a>
+        </div>
+        <div class="learn-art">
+          <img class="chef" src="img/ui/chef-plate.webp" alt="Smiling chef holding a plate of salad" loading="lazy">
+          <img src="img/ui/meat.webp" alt="" style="left:15.6%;top:13.2%;width:11.3%;rotate:-15deg">
+          <img src="img/ui/onion.webp" alt="" style="left:67.7%;top:16.2%;width:7%;rotate:15deg">
+          <img src="img/ui/vegan.webp" alt="" style="left:83.7%;top:28%;width:11.3%">
+          <img src="img/ui/tomato.webp" alt="" style="left:4.8%;top:70.9%;width:7%">
+        </div>
+      </div>
+    </section>
+
+    <section class="instagram">
+      <div class="container">
+        <h2>Check out @foodieland on Instagram</h2>
+        <p class="section-intro">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua</p>
+        <div class="row row-cards row-cols-1 row-cols-sm-2 row-cols-lg-4" id="instagram"></div>
+        <a class="btn btn-primary" id="instagramLink" href="https://www.instagram.com/" target="_blank" rel="noopener">Visit Our Instagram <svg class="icon" aria-hidden="true"><use href="#i-instagram"></use></svg></a>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="two-up">
+        <h2>Try this delicious recipe to make your day</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua</p>
+      </div>
+      <div class="row row-cards row-cols-1 row-cols-sm-2 row-cols-lg-4" id="homeMore"></div>
+    </section>
+  </main>
+
+  <div data-block="subscribe"></div>
+  <footer data-block="footer"></footer>
+
+  <script src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
+  <script src="js/icons.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

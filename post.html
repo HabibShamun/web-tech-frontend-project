@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Article | Foodieland</title>
+  <meta name="description" content="A story from the Foodieland blog.">
+  <link rel="icon" href="img/ui/vegan.webp" type="image/webp">
+  <link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="post" data-nav="Blog">
+  <a class="visually-hidden-focusable" href="#main">Skip to content</a>
+  <header data-block="navbar"></header>
+  <noscript><p class="container empty">Please turn on JavaScript to see the recipes.</p></noscript>
+
+  <main id="main">
+    <article class="container page-top">
+      <header class="post-head">
+        <h1 class="display" id="title"></h1>
+        <div class="byline byline-row" id="postMeta"></div>
+        <p id="intro"></p>
+      </header>
+      <img class="post-photo" id="postPhoto" alt="">
+
+      <div class="post-main">
+        <div class="post-body" id="postBody"></div>
+        <aside class="share-on">
+          <h2>Share this on:</h2>
+          <ul class="list-unstyled">
+            <li><a id="shareFacebook" target="_blank" rel="noopener" aria-label="Share on Facebook"><svg class="icon" aria-hidden="true"><use href="#i-facebook"></use></svg></a></li>
+            <li><a id="shareTwitter" target="_blank" rel="noopener" aria-label="Share on Twitter"><svg class="icon" aria-hidden="true"><use href="#i-twitter"></use></svg></a></li>
+            <li><button id="shareInstagram" type="button" aria-label="Copy the link for Instagram"><svg class="icon" aria-hidden="true"><use href="#i-instagram"></use></svg></button></li>
+          </ul>
+        </aside>
+      </div>
+    </article>
+    <div data-block="subscribe"></div>
+    <div id="recommended"></div>
+  </main>
+
+  <footer data-block="footer"></footer>
+
+  <script src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
+  <script src="js/icons.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
